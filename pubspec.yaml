@@ -1,0 +1,41 @@
+name: theodo_weather
+description: "Application météo qui permet d'avoir le forecast des 24 prochaines heures."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.8.0
+  get_it: ^8.0.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.7
+  dartz: ^0.10.1
+  
+  # Routing
+  auto_route: ^9.2.2
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.13
+  auto_route_generator: ^9.0.0
+  hive_generator: ^2.0.1
+
+flutter:
+
+  uses-material-design: true
+
